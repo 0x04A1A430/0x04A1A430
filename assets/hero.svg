@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="xudca — 0x04A1A430">
+  <defs>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#8B949E"/>
+    </linearGradient>
+    <linearGradient id="hexGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#1F6FEB"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#30363D" opacity="0.55"/>
+    </pattern>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card">
+      <rect x="1" y="1" width="1198" height="318" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect x="1" y="1" width="1198" height="318" rx="24" fill="#0D1117"/>
+    <rect x="1" y="1" width="1198" height="318" fill="url(#dots)" opacity="0.5"/>
+    <circle cx="960" cy="165" r="300" fill="url(#glow)"/>
+    <rect x="24" y="1.5" width="520" height="2" fill="url(#accentLine)"/>
+    <rect x="1" y="1" width="1198" height="318" rx="24" fill="none" stroke="#30363D" stroke-width="1.5"/>
+  </g>
+
+  <!-- corner ticks -->
+  <g stroke="#30363D" stroke-width="2" stroke-linecap="round">
+    <path d="M28 20v10 M23 25h10"/>
+    <path d="M1172 20v10 M1167 25h10"/>
+    <path d="M28 300v10 M23 305h10"/>
+    <path d="M1172 300v10 M1167 305h10"/>
+  </g>
+
+  <!-- identity -->
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+    <text x="64" y="70" font-size="15" fill="#3FB950" letter-spacing="1.5">$ whoami</text>
+    <rect x="168" y="57" width="9" height="16" fill="#3FB950" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0;0.85" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="60" y="166" font-size="94" font-weight="700" letter-spacing="-3" fill="url(#nameGrad)">xudca</text>
+
+    <text x="64" y="206" font-size="20" fill="#8B949E" letter-spacing="0.5">0x04A1A430<tspan fill="#30363D">  /  </tspan><tspan fill="#8B949E">UTC+4</tspan><tspan fill="#30363D">  /  </tspan><tspan fill="#3FB950">● open to work</tspan></text>
+
+    <text x="64" y="248" font-size="17" fill="#58A6FF" letter-spacing="2.5">BOTS · AUTOMATION · IOS UTILITIES</text>
+  </g>
+
+  <!-- stats -->
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="0.8">
+    <text x="64" y="290" fill="#6E7681"><tspan fill="#E6EDF3" font-weight="700">09</tspan> repos   <tspan fill="#30363D">·</tspan>   <tspan fill="#E6EDF3" font-weight="700">11</tspan> stars   <tspan fill="#30363D">·</tspan>   <tspan fill="#E6EDF3" font-weight="700">05</tspan> gists   <tspan fill="#30363D">·</tspan>   since <tspan fill="#E6EDF3">2025</tspan></text>
+  </g>
+
+  <!-- mark -->
+  <g transform="translate(950,164)">
+    <ellipse rx="176" ry="132" fill="none" stroke="#21262D" stroke-width="1" stroke-dasharray="3 7" transform="rotate(-18)"/>
+    <ellipse rx="140" ry="176" fill="none" stroke="#21262D" stroke-width="1" stroke-dasharray="3 9" transform="rotate(24)"/>
+    <circle cx="-158" cy="-74" r="3" fill="#58A6FF"/>
+    <circle cx="150" cy="96" r="2.5" fill="#3FB950"/>
+    <polygon points="0,-104 90,-52 90,52 0,104 -90,52 -90,-52" fill="#0D1117" stroke="url(#hexGrad)" stroke-width="2"/>
+    <polygon points="0,-84 73,-42 73,42 0,84 -73,42 -73,-42" fill="none" stroke="#30363D" stroke-width="1"/>
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle">
+      <text x="0" y="6" font-size="54" font-weight="700" fill="#E6EDF3">&lt;<tspan fill="#58A6FF">/</tspan>&gt;</text>
+      <text x="0" y="44" font-size="13" fill="#8B949E" letter-spacing="3">0x04A1A430</text>
+    </g>
+  </g>
+</svg>

@@ -1,254 +1,156 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=161B22&height=220&section=header&text=xudca&fontSize=75&fontAlign=50&fontAlignY=35&desc=0x04A1A430&descSize=20&descAlign=50&descAlignY=55&animation=twinkling&fontColor=C9D1D9&descColor=8B949E&borderRadius=20&font=Sono&stroke=30363D&strokeWidth=2&wave=1&waveOffset=0" width="100%" />
+<img src="assets/hero.svg" alt="xudca — 0x04A1A430" width="100%" />
 
-<br>
+<br><br>
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sono&size=18&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=500&lines=Python+%7C+Rust+%7C+C%23;Flask+%7C+Docker+%7C+Git+%7C+Linux;Building+tools+%26+utilities)
+<a href="https://github.com/0x04A1A430">
+  <img src="https://readme-typing-svg.demolab.com?font=Sono&weight=500&size=18&duration=2600&pause=800&color=8B949E&center=true&vCenter=true&repeat=true&width=620&lines=Python+%C2%B7+Rust+%C2%B7+Swift+%C2%B7+C%23;bots+%C2%B7+automation+%C2%B7+iOS+utilities;automate+it+once%2C+forget+it+forever" alt="Python · Rust · Swift · C#" />
+</a>
 
-<br>
+<br><br>
 
-<img src="https://komarev.com/ghpvc/?username=0x04A1A430&style=flat-square&color=8B949E&labelColor=0D1117&label=Profile+Views" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/0x04A1A430?style=flat-square&color=8B949E&labelColor=0D1117&logo=github&logoColor=C9D1D9&label=Followers" alt="Followers" />
-
-</div>
-
----
-
-<div align="center">
-
-## About Me
-
-> A developer building bots, automation tools, and utilities across multiple languages and platforms. Focused on creating practical solutions that work.
+<img src="https://komarev.com/ghpvc/?username=0x04A1A430&style=flat-square&color=161B22&labelColor=0D1117&label=profile+views" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/0x04A1A430?style=flat-square&color=161B22&labelColor=0D1117&logo=github&logoColor=8B949E&label=followers" alt="Followers" />
 
 </div>
 
-<div align="center">
+## About
 
-<table align="center">
-<tr>
-<td align="left">Currently working on</td>
-<td align="left">automation tools and window management utilities</td>
-</tr>
-<tr>
-<td align="left">Exploring</td>
-<td align="left"><b>Rust</b> and <b>Crystal</b> alongside my main stack</td>
-</tr>
-<tr>
-<td align="left">Comfortable with</td>
-<td align="left"><code>Python</code> · <code>Rust</code> · <code>C#</code> · <code>JavaScript</code> · <code>Shell</code></td>
-</tr>
-<tr>
-<td align="left">Based in</td>
-<td align="left"><b>UTC+4</b></td>
-</tr>
-<tr>
-<td align="left">Philosophy</td>
-<td align="left">I prefer automating things over doing them manually</td>
-</tr>
+Developer building bots, automation and small utilities. Python first — Rust, Swift and C# when the job calls for it. I would rather automate something once than do it manually twice.
+
+<table>
+  <tr>
+    <td><b>Now</b></td>
+    <td>Telegram bots · Remnawave tooling · iOS utilities</td>
+  </tr>
+  <tr>
+    <td><b>Exploring</b></td>
+    <td>Rust, Crystal and clean async design</td>
+  </tr>
+  <tr>
+    <td><b>Stack</b></td>
+    <td><code>Python</code> <code>Rust</code> <code>Swift</code> <code>C#</code> <code>JavaScript</code> <code>Shell</code></td>
+  </tr>
+  <tr>
+    <td><b>Timezone</b></td>
+    <td>UTC+4 · open to work</td>
+  </tr>
+  <tr>
+    <td><b>Reach</b></td>
+    <td><a href="https://0x04a1a430.github.io/xudca/">0x04a1a430.github.io/xudca</a> · <a href="https://t.me/cy6su">@cy6su</a> · <a href="mailto:myaaq@yandex.ru">email</a></td>
+  </tr>
 </table>
+
+## Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,rust,swift,cs,js,bash,crystal&theme=dark" alt="Languages" />
+<br>
+<img src="https://skillicons.dev/icons?i=flask,dotnet,docker,git,github,linux,vscode,html,css&theme=dark" alt="Frameworks and tools" />
+
+</div>
+
+## GitHub
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=0x04A1A430&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&icon_color=58A6FF&text_color=8B949E&ring_color=58A6FF&include_all_commits=true&count_private=true&rank_icon=github&custom_title=Statistics" width="48%" alt="GitHub statistics" />
+<img src="https://streak-stats.demolab.com?user=0x04A1A430&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=3FB950&currStreakLabel=58A6FF&sideLabels=8B949E&dates=6E7681&currStreakNum=E6EDF3&sideNums=E6EDF3" width="48%" alt="Contribution streak" />
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0x04A1A430&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&langs_count=8&size_weight=0.5&count_weight=0.5" width="42%" alt="Top languages" />
+
+</div>
+
+## Featured projects
+
+<table>
+  <tr>
+    <th align="left" width="190">Project</th>
+    <th align="left">What it does</th>
+    <th align="center" width="110">Stack</th>
+    <th align="center" width="90">Stars</th>
+  </tr>
+  <tr>
+    <td align="left"><a href="https://github.com/0x04A1A430/xudca"><b>xudca</b></a></td>
+    <td align="left">Personal site — terminal-flavoured portfolio, live on GitHub Pages</td>
+    <td align="center"><img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=58A6FF" alt="TypeScript" /></td>
+    <td align="center"><img src="https://img.shields.io/github/stars/0x04A1A430/xudca?style=flat-square&color=161B22&labelColor=0D1117&logo=github&logoColor=8B949E" alt="Stars" /></td>
+  </tr>
+  <tr>
+    <td align="left"><a href="https://github.com/0x04A1A430/Heroku"><b>Heroku</b></a></td>
+    <td align="left">Advanced Telegram userbot — modular, hardened, self-hosted</td>
+    <td align="center"><img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=58A6FF" alt="Python" /></td>
+    <td align="center"><img src="https://img.shields.io/github/stars/0x04A1A430/Heroku?style=flat-square&color=161B22&labelColor=0D1117&logo=github&logoColor=8B949E" alt="Stars" /></td>
+  </tr>
+  <tr>
+    <td align="left"><a href="https://github.com/0x04A1A430/remnawave-bot"><b>remnawave-bot</b></a></td>
+    <td align="left">Telegram control panel for Remnawave nodes and users</td>
+    <td align="center"><img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=58A6FF" alt="Python" /></td>
+    <td align="center"><img src="https://img.shields.io/github/stars/0x04A1A430/remnawave-bot?style=flat-square&color=161B22&labelColor=0D1117&logo=github&logoColor=8B949E" alt="Stars" /></td>
+  </tr>
+  <tr>
+    <td align="left"><a href="https://github.com/0x04A1A430/konduktor"><b>konduktor</b></a></td>
+    <td align="left">iOS app for train car attendants — station timers, notifications, widgets</td>
+    <td align="center"><img src="https://img.shields.io/badge/Swift-0D1117?style=flat-square&logo=swift&logoColor=58A6FF" alt="Swift" /></td>
+    <td align="center"><img src="https://img.shields.io/github/stars/0x04A1A430/konduktor?style=flat-square&color=161B22&labelColor=0D1117&logo=github&logoColor=8B949E" alt="Stars" /></td>
+  </tr>
+  <tr>
+    <td align="left"><a href="https://github.com/0x04A1A430/SmartPins"><b>SmartPins</b></a></td>
+    <td align="left">Pin and arrange windows — lightweight Windows utility</td>
+    <td align="center"><img src="https://img.shields.io/badge/C%23-0D1117?style=flat-square&logo=dotnet&logoColor=58A6FF" alt="C#" /></td>
+    <td align="center"><img src="https://img.shields.io/github/stars/0x04A1A430/SmartPins?style=flat-square&color=161B22&labelColor=0D1117&logo=github&logoColor=8B949E" alt="Stars" /></td>
+  </tr>
+  <tr>
+    <td align="left"><a href="https://github.com/0x04A1A430/export-ya.music"><b>export-ya.music</b></a></td>
+    <td align="left">Yandex Music playlist exporter</td>
+    <td align="center"><img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=58A6FF" alt="JavaScript" /></td>
+    <td align="center"><img src="https://img.shields.io/github/stars/0x04A1A430/export-ya.music?style=flat-square&color=161B22&labelColor=0D1117&logo=github&logoColor=8B949E" alt="Stars" /></td>
+  </tr>
+</table>
+
+## Contributions
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0x04A1A430/0x04A1A430/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0x04A1A430/0x04A1A430/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/0x04A1A430/0x04A1A430/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
 
 </div>
 
 <details>
-<summary>More about me</summary>
+<summary>Achievements</summary>
 
 <br>
 
 <div align="center">
 
-<table align="center">
-<tr>
-<th align="center" width="140">Field</th>
-<th align="center" width="220">Value</th>
-</tr>
-<tr><td align="center"><b>Name</b></td><td align="center"><code>xudca</code></td></tr>
-<tr><td align="center"><b>GitHub</b></td><td align="center"><a href="https://github.com/0x04A1A430"><code>0x04A1A430</code></a></td></tr>
-<tr><td align="center"><b>Joined</b></td><td align="center">March 2025</td></tr>
-<tr><td align="center"><b>Hireable</b></td><td align="center">Yes</td></tr>
-<tr><td align="center"><b>Timezone</b></td><td align="center">UTC+4</td></tr>
-<tr><td align="center"><b>Gists</b></td><td align="center">5 public</td></tr>
-</table>
-
-</div>
-
-<br>
-
-<div align="center">
-
-### Learning & Goals
-
-<table align="center">
-<tr>
-<th align="center" width="60">Done</th>
-<th align="left">Goal</th>
-</tr>
-<tr><td align="center">[x]</td><td align="left">Master Python</td></tr>
-<tr><td align="center">[x]</td><td align="left">Build a Telegram bot</td></tr>
-<tr><td align="center">[x]</td><td align="left">Create a window management app</td></tr>
-<tr><td align="center">[ ]</td><td align="left">Deepen Rust knowledge</td></tr>
-<tr><td align="center">[ ]</td><td align="left">Contribute to open source</td></tr>
-<tr><td align="center">[ ]</td><td align="left">Explore Crystal language</td></tr>
-</table>
-
-</div>
-
-<br>
-
-<div align="center">
-
-### GitHub Achievements
-
-<img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="48" height="48" alt="Pair Extraordinaire" title="Pair Extraordinaire" />
-<img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="48" height="48" alt="Pull Shark" title="Pull Shark" />
-<img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="48" height="48" alt="YOLO" title="YOLO" />
-<img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="48" height="48" alt="Quickdraw" title="Quickdraw" />
+<img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="44" height="44" alt="Pair Extraordinaire" title="Pair Extraordinaire" />
+<img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="44" height="44" alt="Pull Shark" title="Pull Shark" />
+<img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="44" height="44" alt="YOLO" title="YOLO" />
+<img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="44" height="44" alt="Quickdraw" title="Quickdraw" />
 
 </div>
 
 </details>
 
----
+## Connect
 
 <div align="center">
 
-## Tech Stack
-
-</div>
-
-<div align="center">
-
-<table align="center">
-<tr>
-<th align="center" width="110">Category</th>
-<th align="center">Technologies</th>
-</tr>
-<tr>
-<td align="center"><b>Languages</b></td>
-<td align="center">
-<img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=8B949E" alt="Python" />
-<img src="https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=8B949E" alt="Rust" />
-<img src="https://img.shields.io/badge/C%23-0D1117?style=flat-square&logo=dotnet&logoColor=8B949E" alt="C#" />
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=8B949E" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Shell-0D1117?style=flat-square&logo=gnubash&logoColor=8B949E" alt="Shell" />
-<img src="https://img.shields.io/badge/Crystal-0D1117?style=flat-square&logo=crystal&logoColor=8B949E" alt="Crystal" />
-</td>
-</tr>
-<tr>
-<td align="center"><b>Frameworks</b></td>
-<td align="center">
-<img src="https://img.shields.io/badge/Flask-0D1117?style=flat-square&logo=flask&logoColor=8B949E" alt="Flask" />
-<img src="https://img.shields.io/badge/.NET-0D1117?style=flat-square&logo=dotnet&logoColor=8B949E" alt=".NET" />
-</td>
-</tr>
-<tr>
-<td align="center"><b>Tools</b></td>
-<td align="center">
-<img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=8B949E" alt="Docker" />
-<img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=8B949E" alt="Git" />
-<img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=8B949E" alt="Linux" />
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=8B949E" alt="GitHub" />
-<img src="https://img.shields.io/badge/VS%20Code-0D1117?style=flat-square&logo=visualstudiocode&logoColor=8B949E" alt="VS Code" />
-</td>
-</tr>
-<tr>
-<td align="center"><b>Web</b></td>
-<td align="center">
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=8B949E" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=8B949E" alt="CSS3" />
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-<div align="center">
-
-## GitHub Statistics
-
-<br>
-
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=0x04A1A430&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B949E&icon_color=6E7681&text_color=C9D1D9&include_all_commits=true&count_private=true&custom_title=GitHub%20Statistics" alt="GitHub Stats" width="48%" />
+<a href="https://0x04a1a430.github.io/xudca/"><img src="https://img.shields.io/badge/Website-0D1117?style=for-the-badge&logo=githubpages&logoColor=58A6FF" alt="Website" /></a>
+<a href="https://t.me/cy6su"><img src="https://img.shields.io/badge/Telegram-0D1117?style=for-the-badge&logo=telegram&logoColor=58A6FF" alt="Telegram" /></a>
+<a href="mailto:myaaq@yandex.ru"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email" /></a>
+<a href="https://github.com/0x04A1A430"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="GitHub" /></a>
 
 <br><br>
 
-### Most Used Languages
-
-<br>
-
-<img src="https://img.shields.io/badge/Python-99.07%25-0D1117?style=flat-square&logo=python&logoColor=8B949E&labelColor=21262D&color=8B949E" alt="Python" />
-<img src="https://img.shields.io/badge/C%23-0.41%25-0D1117?style=flat-square&logo=dotnet&logoColor=8B949E&labelColor=21262D&color=6E7681" alt="C#" />
-<img src="https://img.shields.io/badge/HTML-0.24%25-0D1117?style=flat-square&logo=html5&logoColor=8B949E&labelColor=21262D&color=6E7681" alt="HTML" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/CSS-0.12%25-0D1117?style=flat-square&logo=css3&logoColor=8B949E&labelColor=21262D&color=6E7681" alt="CSS" />
-<img src="https://img.shields.io/badge/JavaScript-0.10%25-0D1117?style=flat-square&logo=javascript&logoColor=8B949E&labelColor=21262D&color=6E7681" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Shell-0.07%25-0D1117?style=flat-square&logo=gnubash&logoColor=8B949E&labelColor=21262D&color=6E7681" alt="Shell" />
-
-</div>
-
----
-
-<div align="center">
-
-## Featured Projects
-
-</div>
-
-<div align="center">
-
-<table align="center">
-<tr>
-<th align="left" width="200">Project</th>
-<th align="left">Description</th>
-<th align="center" width="120">Language</th>
-<th align="center" width="80">Stars</th>
-</tr>
-<tr>
-<td align="left"><a href="https://github.com/0x04A1A430/remnawave-bot"><b>remnawave-bot</b></a></td>
-<td align="left">Remnawave Telegram bot</td>
-<td align="center"><img src="https://img.shields.io/badge/Python-0D1117?style=flat&logo=python&logoColor=8B949E" alt="Python" /></td>
-<td align="center"><img src="https://img.shields.io/github/stars/0x04A1A430/remnawave-bot?style=flat&color=8B949E&labelColor=0D1117" alt="Stars" /></td>
-</tr>
-<tr>
-<td align="left"><a href="https://github.com/0x04A1A430/SmartPins"><b>SmartPins</b></a></td>
-<td align="left">App for easy window management</td>
-<td align="center"><img src="https://img.shields.io/badge/C%23-0D1117?style=flat&logo=dotnet&logoColor=8B949E" alt="C#" /></td>
-<td align="center"><img src="https://img.shields.io/github/stars/0x04A1A430/SmartPins?style=flat&color=8B949E&labelColor=0D1117" alt="Stars" /></td>
-</tr>
-<tr>
-<td align="left"><a href="https://github.com/0x04A1A430/async"><b>async</b></a></td>
-<td align="left">Website about Crystal, Rust &amp; Python</td>
-<td align="center"><img src="https://img.shields.io/badge/HTML-0D1117?style=flat&logo=html5&logoColor=8B949E" alt="HTML" /></td>
-<td align="center"><img src="https://img.shields.io/github/stars/0x04A1A430/async?style=flat&color=8B949E&labelColor=0D1117" alt="Stars" /></td>
-</tr>
-<tr>
-<td align="left"><a href="https://github.com/0x04A1A430/export-ya.music"><b>export-ya.music</b></a></td>
-<td align="left">Yandex Music playlist exporter</td>
-<td align="center"><img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat&logo=javascript&logoColor=8B949E" alt="JavaScript" /></td>
-<td align="center"><img src="https://img.shields.io/github/stars/0x04A1A430/export-ya.music?style=flat&color=8B949E&labelColor=0D1117" alt="Stars" /></td>
-</tr>
-</table>
-
-</div>
-
----
-
-<div align="center">
-
-## Connect With Me
-
-<br>
-
-<a href="https://t.me/cy6su"><img src="https://img.shields.io/badge/Telegram-0D1117?style=for-the-badge&logo=telegram&logoColor=8B949E" alt="Telegram" /></a>
-<a href="mailto:myaaq@yandex.ru"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=8B949E" alt="Email" /></a>
-<a href="https://github.com/0x04A1A430"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=8B949E" alt="GitHub" /></a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=161B22&height=120&section=footer&text=Thanks+for+visiting&fontSize=22&fontAlignY=50&animation=twinkling&fontColor=8B949E&borderRadius=20&font=Sono&stroke=30363D&strokeWidth=1&wave=1&waveOffset=0" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161B22,100:0D1117&height=110&section=footer&text=thanks+for+visiting&fontSize=18&fontAlignY=55&animation=twinkling&fontColor=8B949E&font=Sono" width="100%" alt="Thanks for visiting" />
 
 </div>
